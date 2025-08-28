@@ -13,7 +13,6 @@ if (num1 > num2 && num1 > num3 && num1 > num4) {
     console.log("El cuarto numero " + num4 + " es el mayor.");
 }
 
-
 if (num1 < num2 && num1 < num3 && num1 < num4) {
     console.log("El primer numero " + num1 + " es el menor.");
 } else if (num2 < num1 && num2 < num3 && num2 < num4) {
